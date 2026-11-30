@@ -138,3 +138,15 @@ Welcome to the repository! This project contains all course assignments organize
 | Inputs | Processing Steps | Outputs |
 | :--- | :--- | :--- |
 | • Vehicle & battery data<br>• Parking hours & time<br>• User status flags | 1. Prompt and validate user inputs.<br>2. Check station availability and hybrid/electric charging eligibility.<br>3. Compute deficit, assign priority tier, and determine peak/off-peak rates.<br>4. Calculate charging costs with applicable discounts.<br>5. Compute parking fees based on duration and exemptions.<br>6. Output comprehensive system summary report. | • Itemized charging & parking costs<br>• Applied discounts & final payable amount<br>• System summary report & warnings |
+## Assignment 3: Advanced C Programming, Memory Management & Algorithms
+
+
+### Directory Index
+| Folder | Topic | Core Concepts |
+| :--- | :--- | :--- |
+| [`./Assignment3/conway game of life`](./Assignment3/conway%20game%20of%20life) | Conway's Game of Life | 2D Dynamic Memory (`int**`), Double Buffering, File I/O |
+| [`./Assignment3/fast fourier transformer`](./Assignment3/fast%20fourier%20transformer) | 3D Fast Fourier Transform | Iterative Cooley-Tukey ($O(N \log N)$), Pointer Mapping, 3D Transpose |
+| [`./Assignment3/polymorphic graphic engine`](./Assignment3/polymorphic%20graphic%20engine) | Polymorphic Geometry Engine | `void*` Pointers, Type-Tagged Structs, Runtime Dispatch |
+| [`./Assignment3/pattern printing`](./Assignment3/pattern%20printing) | Hollow Pentagon & 5-Pointed Star | Coordinate Geometry, Odd-$N$ Symmetry |
+| [`./Assignment3/taxicab number`](./Assignment3/taxicab%20number) | Ramanujan-Hardy Taxicab Numbers | Unbounded Min-Heap Search, Dynamic `realloc`, `unsigned long long` |
+| [`./Assignment3/geometric convex hull`](./Assignment3/geometric%20convex%20hull) | Geometric Convex Hull Engine | Andrew's Monotone Chain ($O(N \log N)$), 2D Cross Product, CSV Parsing |
