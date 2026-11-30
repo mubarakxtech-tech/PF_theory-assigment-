@@ -1,0 +1,5 @@
+Enter an odd number n:   *
+ * *
+*   *
+ * *
+ *** 
