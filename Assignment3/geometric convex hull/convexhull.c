@@ -11,7 +11,6 @@ typedef struct {
     double x;
     double y;
 } Dot;
-
 typedef struct {
     int type;
     double x1, y1;
